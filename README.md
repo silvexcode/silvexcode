@@ -1,16 +1,28 @@
-## Hi there 👋
+# silvexcode
 
-<!--
-**silvexcode/silvexcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DeFi security researcher · Founder of [SilvexAI](https://silvex.ai)
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Flashloan + oracle manipulation
+- Multi-contract logic vulnerabilities
+- Non-standard reentrancy (callbacks, ERC777 hooks)
+- Access control flaws
+- Math/precision edge cases
+
+## Methodology
+
+Every finding ships with a working Foundry PoC and a mainnet 
+fork transaction hash. No theoretical exploits, no speculation — 
+only reproducible bugs with economic viability proven on-chain.
+
+## Profiles
+
+- Code4rena: *coming soon*
+- Sherlock: *coming soon*
+- Immunefi: *coming soon*
+- Twitter: *coming soon*
+
+## Contact
+
+Bug bounty inquiries: security@silvex.ai
